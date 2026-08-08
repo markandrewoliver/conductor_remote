@@ -2,7 +2,11 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    # Deploys on pushes to the default branch. `main` is the conventional
+    # default; the second entry is this repo's current default branch so the
+    # site deploys without renaming. Once you rename the default to `main`,
+    # you can drop the longer entry.
+    branches: ["main", "claude/conductor-api-github-app-u9o4ie"]
   # Allow manual runs from the Actions tab.
   workflow_dispatch:
 
